@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gyan Bikash Jatiya Vidyalaya, Bangali Para — Assamese medium education from Nursery to Class 8.">
+  <title>Gyan Bikash Jatiya Vidyalaya | Bangali Para</title>
+  <style>
+    :root{--navy:#12345a;--blue:#1769aa;--gold:#f2b84b;--ink:#1d2a3a;--muted:#657487;--paper:#f5f8fc;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .top{background:var(--navy);color:#fff;text-align:center;padding:8px 16px;font-size:13px}
+    header{background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #102b4812}
+    .nav{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);line-height:1.2}
+    .crest{width:45px;height:45px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:22px;border:3px solid var(--gold)}
+    nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:700;color:#334b65}
+    nav a:hover{color:var(--blue)}
+    .hero{background:linear-gradient(120deg,#102e50ed,#1769aadd),linear-gradient(45deg,#234,#567);color:#fff;padding:78px 20px}
+    .hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:35px}
+    .eyebrow{color:#ffcf70;text-transform:uppercase;letter-spacing:2px;font-weight:700;font-size:12px}
+    h1{font-size:clamp(34px,5vw,58px);line-height:1.08;margin:14px 0}
+    .hero p{max-width:620px;color:#e7eff8;font-size:17px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:700;background:var(--gold);color:#172b42}
+    .btn.alt{background:transparent;border:1px solid #ffffff9c;color:#fff}
+    .hero-card{background:#ffffff14;border:1px solid #ffffff35;border-radius:18px;padding:28px;backdrop-filter:blur(5px)}
+    .hero-card strong{display:block;font-size:42px;color:#ffcf70}
+    .hero-card span{color:#e7eff8}
+    .stats{max-width:1000px;margin:-25px auto 0;position:relative;padding:0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .stat{background:#fff;border-radius:12px;padding:20px;text-align:center;box-shadow:0 8px 24px #102b4810}
+    .stat b{display:block;color:var(--blue);font-size:24px}
+    section{max-width:1120px;margin:auto;padding:66px 20px}
+    .section-head{text-align:center;margin-bottom:30px}
+    .section-head small{color:var(--blue);font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+    h2{font-size:clamp(27px,3vw,36px);color:var(--navy);margin:7px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .about{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+    .panel{background:#fff;padding:28px;border-radius:16px;box-shadow:0 8px 25px #102b480b}
+    .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+    .feature{background:#eef5fc;border-radius:10px;padding:13px;font-weight:700;color:#24496d}
+    .notice{background:#fff7e7;border-left:4px solid var(--gold);padding:18px;border-radius:8px}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{background:#fff;padding:22px;border-radius:14px;box-shadow:0 8px 25px #102b480b}
+    .card .symbol{font-size:25px;margin-bottom:10px}
+    .card h3{margin:5px 0;color:var(--navy);font-size:18px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .teachers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .teacher{background:#fff;border-radius:14px;padding:20px;text-align:center;box-shadow:0 8px 25px #102b480b}
+    .avatar{width:58px;height:58px;border-radius:50%;margin:0 auto 12px;background:#e6f0fa;color:var(--blue);display:grid;place-items:center;font-weight:800;font-size:20px}
+    .teacher h3{font-size:16px;margin:4px 0;color:var(--navy)}
+    .teacher p{font-size:13px;color:var(--muted);margin:0}
+    .routine{overflow:auto;background:#fff;border-radius:14px;box-shadow:0 8px 25px #102b480b}
+    table{width:100%;border-collapse:collapse;min-width:520px}
+    th,td{padding:15px;text-align:left;border-bottom:1px solid #e8edf3}
+    th{background:var(--navy);color:#fff}
+    .contact{background:var(--navy);color:#fff;border-radius:18px;padding:35px;display:grid;grid-template-columns:1fr 1fr;gap:25px}
+    .contact h2{color:#fff}.contact p{color:#dbe7f3}
+    .contact .btn{margin-top:10px}
+    footer{background:#0b223d;color:#dbe7f3;text-align:center;padding:22px 16px;font-size:13px}
+    @media(max-width:800px){.hero-inner,.about,.contact{grid-template-columns:1fr}.cards,.teachers{grid-template-columns:repeat(2,1fr)}nav{gap:10px;font-size:12px}.nav{align-items:flex-start;flex-direction:column}}
+    @media(max-width:480px){.cards,.teachers,.stats{grid-template-columns:1fr}.hero{padding:55px 20px}.feature-list{grid-template-columns:1fr}.stat{padding:14px}}
+  </style>
+</head>
+<body>
+  <div class="top">ADMISSIONS OPEN • Nursery to Class VIII • Assamese Medium</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home"><span class="crest">✦</span><span>GYAN BIKASH<br>JATIYA VIDYALAYA</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#classes">Classes</a><a href="#teachers">Teachers</a><a href="#routine">Routine</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">Learn • Grow • Succeed</div>
+          <h1>Building bright futures through education.</h1>
+          <p>Welcome to Gyan Bikash Jatiya Vidyalaya, Bangali Para. We aim to provide a supportive learning environment for young minds.</p>
+          <div class="actions"><a class="btn" href="#contact">Enquire for Admission</a><a class="btn alt" href="#about">Explore School</a></div>
+        </div>
+        <div class="hero-card"><strong>Nursery – VIII</strong><span>Assamese Medium</span><hr style="border:0;border-top:1px solid #ffffff55;margin:20px 0"><strong>75</strong><span>Current students</span></div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>Nursery–8</b><span>Classes offered</span></div>
+      <div class="stat"><b>Assamese</b><span>Medium of instruction</span></div>
+      <div class="stat"><b>Bangali Para</b><span>School location</span></div>
+    </div>
+
+    <section id="about">
+      <div class="section-head"><small>About our school</small><h2>A place to learn and flourish</h2><p>Education with care, values and encouragement.</p></div>
+      <div class="about">
+        <div class="panel">
+          <h3 style="color:var(--navy);margin-top:0">Gyan Bikash Jatiya Vidyalaya</h3>
+          <p>Located at Bangali Para, our school welcomes students from Nursery to Class 8 in the Assamese medium. We believe every child deserves a positive environment to build knowledge, confidence and good values.</p>
+          <div class="feature-list"><div class="feature">✓ Student-focused learning</div><div class="feature">✓ Supportive teachers</div><div class="feature">✓ Foundational education</div><div class="feature">✓ Learning with values</div></div>
+        </div>
+        <div class="notice"><h3 style="margin-top:0;color:var(--navy)">Admission Enquiry</h3><p>Admissions are open for Nursery to Class 8. Please contact the school to confirm available seats, required documents and admission details.</p><a class="btn" href="tel:9101865153">Call the School</a></div>
+      </div>
+    </section>
+
+    <section id="classes">
+      <div class="section-head"><small>Academic programme</small><h2>Classes offered</h2><p>Learning journey from early years through middle school.</p></div>
+      <div class="cards">
+        <div class="card"><div class="symbol">🌱</div><h3>Nursery</h3><p>Early learning and development.</p></div>
+        <div class="card"><div class="symbol">📘</div><h3>Primary</h3><p>Classes 1 to 5.</p></div>
+        <div class="card"><div class="symbol">🎓</div><h3>Middle School</h3><p>Classes 6 to 8.</p></div>
+        <div class="card"><div class="symbol">🗣️</div><h3>Assamese Medium</h3><p>School instruction medium.</p></div>
+      </div>
+    </section>
+
+    <section id="teachers">
+      <div class="section-head"><small>Our educators</small><h2>Meet the teachers</h2><p>Teacher and subject information.</p></div>
+      <div class="teachers">
+        <div class="teacher"><div class="avatar">NA</div><h3>Noser Ali</h3><p>Science & English</p></div>
+        <div class="teacher"><div class="avatar">AH</div><h3>Awal Husain</h3><p>Social Studies</p></div>
+        <div class="teacher"><div class="avatar">HH</div><h3>Habibul Hasan</h3><p>Mathematics & Social Studies</p></div>
+        <div class="teacher"><div class="avatar">MK</div><h3>Mampy Khatun</h3><p>Assamese & Class 5 Hindi</p></div>
+      </div>
+    </section>
+
+    <section id="routine">
+      <div class="section-head"><small>School information</small><h2>School routine</h2><p>School hours: 10:00 AM – 2:00 PM</p></div>
+      <div class="routine"><table><thead><tr><th>Time</th><th>Activity</th></tr></thead><tbody>
+        <tr><td>10:00 AM</td><td>School begins</td></tr>
+        <tr><td>10:00 AM – 2:00 PM</td><td>Classes as per class timetable</td></tr>
+        <tr><td>2:00 PM</td><td>School closes</td></tr>
+      </tbody></table></div>
+      <p style="color:var(--muted);font-size:13px">For the latest class-wise and teacher-wise period routine, please contact the school office.</p>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <div><div class="eyebrow">Get in touch</div><h2>We look forward to welcoming you.</h2><p>Contact the school for admission enquiries, class details and visit information.</p></div>
+        <div><h3>Gyan Bikash Jatiya Vidyalaya</h3><p>📍 Bangali Para, Assam, India<br>📞 9101865153<br>📚 Assamese Medium • Nursery to Class 8</p><a class="btn" href="tel:9101865153">Call 9101865153</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Gyan Bikash Jatiya Vidyalaya. All rights reserved.</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
